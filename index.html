@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fashion Dress Store</title>
+    <link rel="icom" href="dress5.jpeg">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Cheap & Best Fashion Dress Store 👚</h1>
+        <p>Latest Collections | Trendy Styles | Affordable Price</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Offers</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Dress Section -->
+    <section class="products">
+        <div class="card">
+            <img src="dress1.jpeg" alt="Dress 1">
+            <h3>Black bird hoodie</h3>
+            <p>₹566</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="dress2.jpeg" alt="Dress 2">
+            <h3>Party wear combo</h3>
+            <p>₹899</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="dress3.jpeg" alt="Dress 3">
+            <h3>Stylish winter combo</h3>
+            <p>₹1499</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name"><br><br>
+            <input type="email" id="email" placeholder="Your Email"><br><br>
+            <button type="submit">Submit</button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Fashion Dress Store | All Rights Reserved</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
